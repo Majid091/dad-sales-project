@@ -1,0 +1,21 @@
+project_id = "nbwzempoubtfbrjgcfrw"
+
+[functions.tekmetric-sync]
+verify_jwt = false
+
+[functions.browser-inspection-sync]
+verify_jwt = false
+
+[functions.inspection-items-sync]
+verify_jwt = false
+
+[functions.shop-data-export]
+verify_jwt = false
+
+[functions.tekmetric-historical-performance]
+verify_jwt = false
+timeout_sec = 300
+
+[functions.hp-timezone-aggregator]
+verify_jwt = false
+timeout_sec = 300
